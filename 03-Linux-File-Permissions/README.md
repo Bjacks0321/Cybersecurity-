@@ -133,7 +133,7 @@ chmod g-r project_m.txt
 
 ### 3. Protect an Archived Hidden File
 
-The research team needed to remove write permissions from an archived file while retaining read access for the owner and group.
+The research team needed to remove write permissions from an archived file while ensuring that both the owner and group had read-only access.
 
 ```bash
 chmod u-w,g-w,g+r .project_x.txt
@@ -144,7 +144,7 @@ chmod u-w,g-w,g+r .project_x.txt
 | `-rw--w----` | `-r--r-----` |
 | `620` | `440` |
 
-**Security impact:** Removed ordinary write permissions while maintaining read access for the owner and group.
+**Security impact:** Removed owner and group write permissions, preserved owner read access, and granted group read access.
 
 ### 4. Restrict Directory Access
 
