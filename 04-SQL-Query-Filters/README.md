@@ -11,15 +11,9 @@ The project demonstrates foundational SQL querying, logical filtering, pattern m
 
 ## Coursework Attribution
 
-| Category | Details |
-|---|---|
-| Program | Google Cybersecurity Professional Certificate |
-| Platform | Coursera |
-| Course | Course 4 — Tools of the Trade: Linux and SQL |
-| Module | Module 4 — SQL |
-| Portfolio Activity | Apply filters to SQL queries |
-| Project Classification | Guided cybersecurity coursework |
-| Environment | Simulated organizational database |
+This project was completed as part of the Google Cybersecurity Professional Certificate.
+
+The project was completed as guided cybersecurity coursework using a simulated organizational database.
 
 The original assignment and supporting documentation have been preserved. Additional technical observations made during the subsequent portfolio review are identified separately.
 
