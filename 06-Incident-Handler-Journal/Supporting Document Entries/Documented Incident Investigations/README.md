@@ -1,43 +1,141 @@
-## 🛡️ Entry 1: Documenting a Ransomware Attack
 
-### 📖 Scenario Summary  
-This simulated activity described a ransomware attack that affected a small U.S.-based healthcare clinic. On a Tuesday morning around 9:00 a.m., several employees discovered they could no longer access essential files like medical records. A ransom note on their computers stated that the organization’s data had been encrypted. The attackers demanded a large sum of money for a decryption key.  
+# Documented Incident Investigations
 
-The investigation revealed that the attack originated from phishing emails sent to multiple employees. These emails contained malicious attachments that, once opened, deployed ransomware and locked the organization out of its critical systems. As a result, operations were halted, and external assistance was needed to respond to the incident.
+## Overview
 
-### 🔍 Activity Overview  
-My task was to document the incident using the structure of an incident handler’s journal entry. This helped me practice breaking down an incident clearly and professionally while identifying key threat factors using the 5 W’s: Who, What, When, Where, Why.
+This section of the Incident Handler Journal documents two cybersecurity incident investigation activities completed in 2025 as part of the Google Cybersecurity Professional Certificate.
 
-### 🛠️ Steps Taken  
-1. Read through the scenario and note key event details.  
-2. Opened my incident handler’s journal and logged the actual date.  
-3. Added an entry number and description.  
-4. Answered the 5 W’s based on the facts provided.  
-5. Added personal notes and thoughts about the situation.  
-6. Saved the entry for my cybersecurity portfolio.
+The activities focus on structured incident documentation, suspicious file investigation, threat intelligence analysis, and the classification of indicators of compromise (IoCs).
 
-## 🔍 Entry 4: Investigating a Suspicious File with VirusTotal and Mapping IoCs with the Pyramid of Pain
+| Journal Entry | Activity | Focus Area |
+|---|---|---|
+| 01 | Ransomware Attack Documentation | Incident documentation and analysis |
+| 04 | Suspicious File Investigation | VirusTotal and Pyramid of Pain |
 
-### 🔍 Activity Overview  
-In this combined activity, I investigated a file hash reported in a security alert using **VirusTotal**, then categorized the **Indicators of Compromise (IoCs)** using the **Pyramid of Pain** framework. The scenario involved a password-protected spreadsheet received via phishing, which triggered a payload after being opened.
+## Entry 01 — Ransomware Attack Documentation
 
-### 🛠️ Steps Taken  
-1. Reviewed the incident timeline:  
-   - Employee received a phishing email  
-   - File downloaded and opened  
-   - Payload executed, creating suspicious files  
-   - Alert triggered by the IDS  
-2. I took the SHA256 hash and searched for it on VirusTotal.  
-3. Examined results across tabs:  
-   - **Detection**: Checked how many vendors flagged it as malicious  
-   - **Details**: Found related hashes (MD5, SHA1)  
-   - **Behavior**: Analyzed sandbox actions like process creation and network traffic  
-   - **Relations**: Reviewed domains and IPs contacted by the file  
-4. Determined the file was malicious based on vendor ratio and community score.  
-5. Documented IoCs in the **Pyramid of Pain.pdf**, placing each indicator in the proper category:  
-   - **Hash value** (SHA256): Identifies the file uniquely, but it is easy for attackers to change  
-   - **IP Address** (e.g., 114.149.208.238): Used by malware for communication  
-   - **Domain Name** (e.g., `org.misecure.com`): Flagged as malicious contact domain  
-   - **Network/Host Artifacts**: Evidence of file creation and HTTP requests  
-   - **TTPs**: Noted tactics like phishing and sandbox evasion behaviors  
-6. Reflected on which IoCs are most valuable to defenders and hardest for attackers to alter.
+### Scenario Summary
+
+The provided scenario describes a ransomware attack affecting a small U.S.-based healthcare clinic.
+
+On a Tuesday morning at approximately 9:00 a.m., employees discovered that they could no longer access essential files, including medical records. A ransom note indicated that organizational data had been encrypted and that the attackers demanded payment in exchange for a decryption key.
+
+The scenario identified phishing emails containing malicious attachments as the source of the ransomware infection. The incident disrupted critical business operations and required external assistance.
+
+### Activity Objective
+
+Document the security incident using an incident handler's journal and organize relevant information using the five W's: Who, What, When, Where, and Why.
+
+### Tasks Completed
+
+1. Reviewed the provided incident scenario.
+2. Identified relevant incident details.
+3. Recorded the journal entry date, entry number, and activity description.
+4. Documented the five W's using information provided in the scenario.
+5. Recorded personal observations and reflections.
+6. Saved the completed journal entry.
+
+### Incident Documentation
+
+| Category | Scenario Details |
+|---|---|
+| Incident Type | Ransomware |
+| Affected Organization | Small healthcare clinic |
+| Initial Attack Vector | Phishing emails containing malicious attachments |
+| Affected Information | Essential organizational files, including medical records |
+| Business Impact | Loss of access to critical systems and disruption of operations |
+| Documentation Method | Five W's and incident handler's journal |
+
+### Skills Demonstrated
+
+- Structured incident documentation.
+- Identification of relevant security incident details.
+- Recognition of phishing and ransomware activity.
+- Documentation of operational impacts.
+- Technical writing and analytical reasoning.
+
+## Entry 04 — Suspicious File Investigation
+
+### Scenario Summary
+
+The provided scenario involved an employee who received a phishing email containing a password-protected spreadsheet.
+
+After the spreadsheet was downloaded and opened, a malicious payload executed, creating suspicious files and triggering an intrusion detection system (IDS) alert.
+
+### Activity Objective
+
+Investigate the suspicious file hash using VirusTotal and classify the associated indicators of compromise using the Pyramid of Pain.
+
+### Tools and Frameworks
+
+| Tool or Framework | Application |
+|---|---|
+| VirusTotal | Suspicious file investigation and threat intelligence analysis |
+| SHA-256 | File hash identification and lookup |
+| MD5 and SHA-1 | Review of associated file hashes |
+| Pyramid of Pain | Classification of indicators of compromise |
+| Incident Handler's Journal | Documentation of findings and observations |
+
+### Investigation Activities
+
+1. Reviewed the incident timeline provided in the coursework.
+2. Searched for the supplied SHA-256 file hash using VirusTotal.
+3. Examined the available threat intelligence information.
+4. Evaluated the file using detection results and community information.
+5. Documented and categorized indicators of compromise using the Pyramid of Pain.
+6. Recorded observations and reflected on the value of different indicators to security analysts.
+
+### VirusTotal Analysis
+
+The investigation included reviewing the following VirusTotal sections:
+
+| Section | Information Reviewed |
+|---|---|
+| Detection | Security vendor detection results |
+| Details | File information and associated hash values |
+| Behavior | Reported sandbox activity, process creation, and network traffic |
+| Relations | Associated domains and IP addresses |
+
+### Original Findings
+
+During the coursework, the suspicious file was identified as malicious based on the VirusTotal detection results and community score.
+
+The investigation included reviewing associated file hashes, IP addresses, domain names, file creation activity, network requests, and reported malware behavior.
+
+### Pyramid of Pain Classification
+
+The following table summarizes indicator categories and observations documented in the original activity.
+
+| Indicator Category | Documented Information |
+|---|---|
+| Hash Values | SHA-256 file hash |
+| IP Addresses | IP addresses associated with malware communication |
+| Domain Names | Domains identified during the investigation |
+| Network and Host Artifacts | File creation activity and HTTP requests |
+| Tactics, Techniques, and Procedures (TTPs) | Phishing and sandbox evasion behavior |
+
+The completed Pyramid of Pain assignment contains the specific indicators recorded during the coursework.
+
+### Skills Demonstrated
+
+- Suspicious file hash investigation.
+- Interpretation of VirusTotal detection results.
+- Review of threat intelligence information.
+- Identification of indicators of compromise.
+- Indicator classification using the Pyramid of Pain.
+- Documentation of investigation findings.
+
+## Supporting Documentation
+
+- [Incident Handler's Journal](../../Incident%20handler%27s%20journal%20%20%281%29.pdf)
+- [Pyramid of Pain](Pyramid%20of%20Pain.pdf)
+
+## Conclusion
+
+These activities strengthened my understanding of structured incident documentation, suspicious file investigation, threat intelligence analysis, and indicator classification.
+
+The findings and observations presented in this documentation reflect the original guided coursework and provided incident scenarios.
+
+---
+
+[Return to Project 06 — Incident Handler Journal](../../README.md)

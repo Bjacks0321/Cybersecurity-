@@ -1,27 +1,140 @@
-# 🔐 Project 5: Incident Handler’s Journal — Overview
 
-## 📘 Project Purpose
-This project aimed to simulate the role of an incident handler working in a Security Operations Center (SOC). Through real-world scenarios and hands-on technical labs, I practiced documenting incidents and analyzing threats using industry-standard tools and frameworks.
+# Project 06 — Incident Handler Journal
 
-## 🎯 Learning Objectives
-- Document security incidents using the 5 W’s (Who, What, When, Where, Why).
-- Perform technical investigations using tools like **Wireshark**, **tcpdump**, and **VirusTotal**.
-- Identify and classify **Indicators of Compromise (IoCs)** using the **Pyramid of Pain** model.
-- Reflect on outcomes and lessons learned from each incident or lab experience.
+## Project Overview
 
-## 📂 Journal Entry Categories
-This project includes four journal entries, organized into two categories:
+This project demonstrates foundational cybersecurity incident documentation, network traffic analysis, and threat intelligence investigation through four incident handler journal entries.
 
-### 🧾 Documented Incident Investigation Entries  
-Simulated incident scenarios following a real-world response workflow:
-- **Entry #1: Ransomware Attack Documentation**
-- **Entry #4: Investigating a Suspicious File + Pyramid of Pain Mapping**
+The activities simulate responsibilities associated with a Security Operations Center (SOC), including documenting security incidents, examining network traffic, investigating suspicious files, and classifying indicators of compromise (IoCs).
 
-### 🧪 Technical Tool Practice Entries  
-Hands-on labs exploring packet capture and analysis:
-- **Entry #2: Wireshark Packet Analysis**
-- **Entry #3: Capturing Network Traffic with tcpdump**
+## Coursework Attribution
 
-## 📄 Important Note:
-> 🔎 **To review the detailed activity overviews and step-by-step breakdowns for each journal entry, please refer to this project's `README.md` file.**  
-> The `README.md` explains the purpose, scenario, and tasks for each entry in my own words and serves as the full narrative for this submission.
+This project was completed in 2025 as part of the Google Cybersecurity Professional Certificate.
+
+The project consists of guided cybersecurity coursework, simulated incident scenarios, and hands-on technical labs. The documentation reflects the provided course materials, activities completed, and findings recorded during the coursework.
+
+## Project Objectives
+
+- Document security incidents using the five W's: Who, What, When, Where, and Why.
+- Analyze network packets using Wireshark.
+- Capture and examine network traffic using tcpdump.
+- Investigate a suspicious file using VirusTotal.
+- Identify and classify indicators of compromise using the Pyramid of Pain.
+- Document findings, observations, and lessons learned in an incident handler's journal.
+
+## Tools and Technologies
+
+| Tool or Framework | Application |
+|---|---|
+| Wireshark | Network packet inspection and protocol analysis |
+| tcpdump | Command-line network traffic capture and analysis |
+| Linux | Command-line operations during network traffic labs |
+| curl | HTTP traffic generation during technical practice |
+| VirusTotal | Suspicious file hash investigation and threat intelligence analysis |
+| Pyramid of Pain | Classification of indicators of compromise |
+| Incident Handler's Journal | Structured incident documentation and reflection |
+
+## Journal Entry Summary
+
+The project contains four journal entries organized into two categories: documented incident investigations and technical tool practice entries.
+
+| Entry | Activity | Focus Area |
+|---|---|---|
+| 01 | Ransomware Attack Documentation | Incident documentation and analysis |
+| 02 | Packet Analysis with Wireshark | Network packet inspection |
+| 03 | Network Traffic Capture with tcpdump | Command-line network traffic analysis |
+| 04 | Suspicious File Investigation | Threat intelligence and IoC classification |
+
+### Documented Incident Investigations
+
+#### Entry 01 — Ransomware Attack Documentation
+
+Documented a simulated ransomware incident affecting a small healthcare clinic. The activity focused on organizing incident details using the five W's and recording observations based on the provided scenario.
+
+#### Entry 04 — Suspicious File Investigation
+
+Investigated a suspicious file hash using VirusTotal in a simulated phishing-related security incident. Reviewed threat intelligence information and categorized indicators of compromise using the Pyramid of Pain.
+
+[View Documented Incident Investigations](Supporting%20Document%20Entries/Documented%20Incident%20Investigations/README.md)
+
+### Technical Tool Practice Entries
+
+#### Entry 02 — Packet Analysis with Wireshark
+
+Examined a provided packet capture file using Wireshark. Practiced applying display filters, inspecting packet details, and interpreting network protocols and traffic.
+
+#### Entry 03 — Network Traffic Capture with tcpdump
+
+Used tcpdump in a Linux lab environment to identify network interfaces, capture network traffic, apply filters, and save and examine packet capture files.
+
+[View Technical Tool Practice Entries](Supporting%20Document%20Entries/Technical%20Tool%20Practice%20Entries/README.md)
+
+## Skills Demonstrated
+
+### Incident Documentation and Analysis
+
+- Structured security incident documentation.
+- Identification of relevant incident details.
+- Analysis of simulated ransomware and phishing incidents.
+- Documentation of findings and observations.
+
+### Network Security
+
+- Network packet inspection.
+- Network protocol analysis.
+- Wireshark display filtering.
+- Command-line packet capture and filtering.
+- Packet capture file analysis.
+
+### Threat Intelligence
+
+- Suspicious file hash investigation.
+- Interpretation of VirusTotal results.
+- Identification of indicators of compromise.
+- Indicator classification using the Pyramid of Pain.
+
+### Professional Skills
+
+- Technical documentation.
+- Analytical reasoning.
+- Attention to detail.
+- Communication of security findings.
+
+## Learning Outcomes
+
+Through these activities, I developed practical experience with foundational cybersecurity tools and incident documentation techniques.
+
+The coursework strengthened my understanding of how security analysts examine network traffic, investigate suspicious files, identify indicators of compromise, and document security-related observations.
+
+## Repository Structure and Documentation
+
+```text
+06-Incident-Handler-Journal/
+|
+|-- README.md
+|-- Incident handler's journal  (1).pdf
+|
+`-- Supporting Document Entries/
+    |
+    |-- Documented Incident Investigations/
+    |   |-- README.md
+    |   `-- Pyramid of Pain.pdf
+    |
+    `-- Technical Tool Practice Entries/
+        `-- README.md
+```
+
+### Original Coursework
+
+- [Incident Handler's Journal](Incident%20handler%27s%20journal%20%20%281%29.pdf)
+- [Pyramid of Pain](Supporting%20Document%20Entries/Documented%20Incident%20Investigations/Pyramid%20of%20Pain.pdf)
+
+## Project Conclusion
+
+This project demonstrates the application of foundational incident handling, network traffic analysis, threat intelligence, and technical documentation skills developed during the Google Cybersecurity Professional Certificate.
+
+The original journal entries and supporting documentation reflect the activities completed and findings recorded throughout the coursework.
+
+---
+
+[Return to Cybersecurity Portfolio](../README.md)
