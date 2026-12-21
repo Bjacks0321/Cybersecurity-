@@ -1,0 +1,28 @@
+
+# ============================================================
+# Cybersecurity Portfolio - Git Ignore Configuration
+# ============================================================
+
+# Python bytecode and cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtual environments
+.venv/
+venv/
+
+# Automated testing artifacts
+.pytest_cache/
+
+# Code coverage artifacts
+.coverage
+htmlcov/
+
+# Local environment variables
+.env
+.env.local
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
