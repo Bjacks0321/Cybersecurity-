@@ -154,17 +154,20 @@ The enhanced implementation follows a structured processing workflow.
 ```mermaid
 flowchart TD
     A[Start] --> B[Supply allow list, removal list, and output paths]
-    B --> C[Read input files]
-    C --> D[Validate IP addresses and output destination]
-    D --> E[Filter designated IP addresses]
-    E --> F[Calculate execution summary]
-    F --> G[Write filtered output]
-    G --> H[Return execution summary]
-    H --> I[End]
-    C -. Input error .-> J[Raise exception]
-    D -. Validation error .-> J
-    G -. File operation error .-> J
+    B --> C[Resolve paths and check input file overwrite protection]
+    C --> D[Read input files]
+    D --> E[Validate IP addresses]
+    E --> F[Filter designated IP addresses]
+    F --> G[Calculate execution summary]
+    G --> H[Write filtered output]
+    H --> I[Return execution summary]
+    I --> J[End]
+    C -. Path or protection error .-> K[Raise exception]
+    D -. Input error .-> K
+    E -. Validation error .-> K
+    H -. File operation error .-> K
 ```
+
 
 The workflow illustrates the main processing responsibilities at a conceptual level.
 
