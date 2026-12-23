@@ -100,9 +100,9 @@ Recommended recovery activities included:
 
 - Restoring critical network services.
 - Applying relevant security updates.
-- Improving firewall and IDS/IPS configurations.
+- Updating firewall and IDS/IPS configurations based on lessons learned.
 - Implementing redundant failover capabilities.
-- Developing an incident response playbook.
+- Developing an incident response playbook to improve preparedness for future incidents.
 - Conducting a post-incident review to identify lessons learned.
 
 ## Technical Review and Additional Considerations
