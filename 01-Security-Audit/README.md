@@ -9,7 +9,9 @@
 
 This project involved conducting a simulated internal IT security audit for Botium Toys, a fictional retail organization, as part of my Google Cybersecurity Professional Certificate training.
 
-The assessment focused on evaluating existing security controls, identifying security and compliance gaps, analyzing organizational risks, and recommending measures to improve the organization's security posture.
+Using the provided business scenario, risk assessment report, and security control reference materials, I evaluated 14 security controls and 12 compliance-related practices, completing a total of 26 assessment items.
+
+My assessment focused on identifying security and compliance gaps, analyzing associated organizational risks, and developing remediation recommendations to improve the organization's security posture.
 
 The project applied foundational concepts from the NIST Cybersecurity Framework (CSF), security risk management, and regulatory compliance.
 
@@ -74,10 +76,10 @@ The following table summarizes the security controls evaluated during the audit,
 | Separation of duties | Administrative | Not implemented |
 | Firewall | Technical | Implemented |
 | Intrusion detection system (IDS) | Technical | Not implemented |
-| Data backups | Technical | Not implemented |
+| Critical data backups | Technical | Not implemented |
 | Antivirus software | Technical | Implemented |
 | Legacy system maintenance | Technical | Present but inadequate |
-| Encryption | Technical | Not implemented |
+| Customer payment card data encryption | Technical | Not implemented |
 | Password management system | Technical | Not implemented |
 | Physical locks | Physical | Implemented |
 | CCTV surveillance | Physical | Implemented |
@@ -96,6 +98,8 @@ The original coursework evaluated selected practices associated with the followi
 | System and Organization Controls (SOC) | 4 | 2 | 2 |
 | **Total** | **12** | **4** | **8** |
 
+The assessment identified the greatest concentration of gaps among the reviewed PCI DSS practices, highlighting payment card data protection as a priority for remediation. Additional gaps in GDPR and SOC-related practices identified opportunities to strengthen data protection, access management, and organizational security controls.
+
 These results represent responses to the original coursework checklist and do not constitute a formal compliance determination or independent assurance audit.
 
 ---
@@ -105,15 +109,15 @@ These results represent responses to the original coursework checklist and do no
 | Finding | Associated Risk |
 |---|---|
 | Excessive employee access privileges | Unauthorized access and insider threats |
-| Lack of encryption | Exposure of sensitive customer and financial information |
+| Lack of customer payment card data encryption | Unauthorized disclosure of sensitive payment card information |
 | Missing separation of duties | Fraud and unauthorized activity |
-| Missing intrusion detection system | Undetected malicious network activity |
+| Missing intrusion detection system | Undetected malicious network activity and delayed incident detection |
 | Missing critical data backups | Data loss and limited recovery capabilities |
-| Missing disaster recovery plans | Business disruption |
+| Missing disaster recovery plans | Prolonged operational disruption and delayed restoration of critical services |
 | Inadequate password policies | Account compromise |
 | Inadequate asset classification | Insufficient protection of critical assets |
-| Unstructured legacy system maintenance | Unaddressed security vulnerabilities |
-| Missing centralized password management | Password-related security and productivity issues |
+| Unstructured legacy system maintenance | Potential exploitation of unaddressed security vulnerabilities |
+| Missing centralized password management | Increased risk of weak or reused passwords and account compromise |
 
 ---
 
@@ -129,9 +133,10 @@ Based on the assessment findings, the following security improvements were recom
 - Strengthen password policies.
 - Implement centralized password management.
 
+
 ### Data Protection
 
-- Implement encryption to protect sensitive information.
+- Implement encryption to protect sensitive information, including customer payment card data.
 - Improve asset inventory and data classification.
 - Strengthen safeguards for customer and payment card information.
 
@@ -155,7 +160,10 @@ Based on the assessment findings, the following security improvements were recom
 
 ---
 
+
 ## Project Results
+
+### Original Coursework Results
 
 | Metric | Result |
 |---|---:|
@@ -167,6 +175,19 @@ Based on the assessment findings, the following security improvements were recom
 | Compliance practices marked No | 8 |
 | Total assessment items | 26 |
 | Scenario-provided risk score | 8/10 |
+
+### Subsequent Technical Review Results
+
+| Security Control Assessment | Count |
+|---|---:|
+| Implemented | 5 |
+| Present but inadequate | 2 |
+| Not implemented | 7 |
+| **Total** | **14** |
+
+The subsequent technical review refined the classifications of password policies and legacy system maintenance to more accurately reflect the conditions documented in the original business scenario.
+
+These revised classifications represent a clarification of the original assessment findings rather than changes to the organization's security posture.
 
 The original scenario identified a high level of organizational risk due to inadequate security controls, asset management weaknesses, and compliance gaps.
 
@@ -208,17 +229,35 @@ NIST CSF 2.0 introduced Govern as an additional function, emphasizing cybersecur
 
 The original coursework describes a plan to notify EU customers within 72 hours of a breach.
 
-A more precise interpretation distinguishes notification of the relevant supervisory authority within 72 hours, where required, from notification of affected individuals without undue delay when the breach presents a high risk to their rights and freedoms.
+A subsequent technical review identified an important distinction between the notification requirements established under Articles 33 and 34 of the GDPR:
+
+- **Article 33:** The controller must notify the relevant supervisory authority promptly and, where feasible, within 72 hours of becoming aware of a personal data breach, unless the breach is unlikely to pose a risk to individuals' rights and freedoms.
+- **Article 34:** Affected individuals must be notified without undue delay when a personal data breach is likely to pose a high risk to their rights and freedoms, subject to applicable exceptions.
+
+This distinction highlights the importance of understanding regulatory notification requirements when evaluating incident response procedures.
 
 ### SOC Reporting
 
-SOC 1 and SOC 2 describe different categories of assurance reports. Type I and Type II distinguish assessments at a specified point in time from assessments that also evaluate operating effectiveness over a specified period.
+SOC 1 and SOC 2 describe different categories of assurance reports, while Type I and Type II distinguish the scope and timeframe of control evaluations.
+
+| Report Category | Primary Focus |
+|---|---|
+| SOC 1 | Service organization controls relevant to users' internal control over financial reporting. |
+| SOC 2 | Controls evaluated against applicable trust services criteria, including security, availability, processing integrity, confidentiality, and privacy. |
+
+| Report Type | Assessment Scope |
+|---|---|
+| Type I | Evaluates the system description and suitability of control design as of a specified date. |
+| Type II | Also evaluates the operating effectiveness of controls over a specified period. |
 
 These clarifications are documented separately to preserve the original coursework while demonstrating continued technical development.
 
 ---
 
+
 ## Skills Demonstrated
+
+The following skills were applied during the original simulated security audit completed as part of the Google Cybersecurity Professional Certificate program.
 
 | Skill Area | Practical Application |
 |---|---|
@@ -234,7 +273,7 @@ These clarifications are documented separately to preserve the original coursewo
 
 ---
 
-## Project Documentation
+## Project Documentation and References
 
 ### Completed Assignment
 
@@ -242,7 +281,7 @@ These clarifications are documented separately to preserve the original coursewo
 |---|---|
 | [Controls and Compliance Checklist](./Assignment/Controls%20and%20compliance%20checklist.pdf) | Completed security controls and compliance assessment, including remediation recommendations. |
 
-### Supporting Documents
+### Course-Provided Supporting Documents
 
 | Document | Description |
 |---|---|
@@ -251,13 +290,28 @@ These clarifications are documented separately to preserve the original coursewo
 
 ---
 
+### Technical References
+
+The following resources support the subsequent technical review and are separate from the original course-provided materials.
+
+| Reference | Purpose |
+|---|---|
+| [NIST Cybersecurity Framework (CSF) 2.0](https://doi.org/10.6028/NIST.CSWP.29) | Supports the clarification of the updated framework and the addition of the Govern function. |
+| [General Data Protection Regulation (GDPR) — Articles 33 and 34](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) | Supports the clarification of personal data breach notification requirements. |
+
+| [AICPA — System and Organization Controls (SOC)](https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services/) | Supports the clarification of SOC report categories and assessment types. |
+
+---
+
 ## Coursework Attribution
 
 This project was completed as part of the Google Cybersecurity Professional Certificate program.
 
-The fictional business scenario, assignment structure, and supporting reference materials originated from the training program.
+The fictional business scenario, assignment structure, risk assessment report, and supporting reference materials were provided by the training program.
 
-The completed assessment, recommendations, and subsequent technical review demonstrate my application and continued development of foundational cybersecurity knowledge.
+My original coursework consisted of completing the Controls and Compliance Checklist, evaluating security controls and compliance-related practices, identifying security gaps, and developing remediation recommendations.
+
+The subsequent technical review and additional technical references were incorporated after completing the original coursework to improve technical accuracy and demonstrate continued professional development.
 
 ---
 
