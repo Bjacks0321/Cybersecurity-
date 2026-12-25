@@ -298,7 +298,6 @@ The following resources support the subsequent technical review and are separate
 |---|---|
 | [NIST Cybersecurity Framework (CSF) 2.0](https://doi.org/10.6028/NIST.CSWP.29) | Supports the clarification of the updated framework and the addition of the Govern function. |
 | [General Data Protection Regulation (GDPR) — Articles 33 and 34](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/) | Supports the clarification of personal data breach notification requirements. |
-
 | [AICPA — System and Organization Controls (SOC)](https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services/) | Supports the clarification of SOC report categories and assessment types. |
 
 ---
